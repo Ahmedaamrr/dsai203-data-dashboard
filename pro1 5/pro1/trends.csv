@@ -1,0 +1,156 @@
+location,year,category,rank,query
+Global,2001,Consumer Brands,1,Nokia
+Global,2001,Consumer Brands,2,Sony
+Global,2001,Consumer Brands,3,BMW
+Global,2001,Consumer Brands,4,Palm
+Global,2001,Consumer Brands,5,Adobe
+Global,2001,Men,1,Nostradamus
+Global,2001,Men,2,Osama bin Laden
+Global,2001,Men,3,Eminem
+Global,2001,Men,4,Michael Jackson
+Global,2001,Men,5,Howard Stern
+Global,2001,Movies,1,Harry Potter
+Global,2001,Movies,2,Lord of the Rings
+Global,2001,Movies,3,Final Fantasy
+Global,2001,Movies,4,Tomb Raider
+Global,2001,Movies,5,Shrek
+Global,2001,MP3 Music Services,1,Morpheus
+Global,2001,MP3 Music Services,2,Napster
+Global,2001,MP3 Music Services,3,Gnutella
+Global,2001,MP3 Music Services,4,Kazaa
+Global,2001,MP3 Music Services,5,Audiogalaxy
+Global,2001,Music Groups,1,Beatles
+Global,2001,Music Groups,2,U2
+Global,2001,Music Groups,3,N Sync
+Global,2001,Music Groups,4,Backstreet Boys
+Global,2001,Music Groups,5,Linkin Park
+Global,2001,New Products,1,Windows XP
+Global,2001,New Products,2,Xbox
+Global,2001,New Products,3,PlayStation 2
+Global,2001,New Products,4,GameCube
+Global,2001,New Products,5,Nokia 5510
+Global,2001,News Resources,1,CNN
+Global,2001,News Resources,2,BBC
+Global,2001,News Resources,3,New York Times
+Global,2001,News Resources,4,MSNBC
+Global,2001,News Resources,5,Washington Post
+Global,2001,Retailers,1,Amazon
+Global,2001,Retailers,2,IKEA
+Global,2001,Retailers,3,"Toys ""R"" Us"
+Global,2001,Retailers,4,Walmart
+Global,2001,Retailers,5,Circuit City
+Global,2001,Sports,1,Anna Kournikova
+Global,2001,Sports,2,Tour de France
+Global,2001,Sports,3,Dale Earnhardt
+Global,2001,Sports,4,Wimbledon
+Global,2001,Sports,5,US Open
+Global,2001,TV Shows,1,Loft Story
+Global,2001,TV Shows,2,Big Brother
+Global,2001,TV Shows,3,The Simpsons
+Global,2001,TV Shows,4,Survivor
+Global,2001,TV Shows,5,Gran Hermano
+Global,2001,Video Games,1,Counterstrike
+Global,2001,Video Games,2,The Sims
+Global,2001,Video Games,3,Operation Flashpoint
+Global,2001,Video Games,4,Moorhuhn 3
+Global,2001,Video Games,5,Wolfenstein
+Global,2001,Women,1,Britney Spears
+Global,2001,Women,2,Pamela Anderson
+Global,2001,Women,3,Jennifer Lopez
+Global,2001,Women,4,Madonna
+Global,2001,Women,5,Aaliyah
+Global,2002,Athletes,1,David Beckham
+Global,2002,Athletes,2,Anna Kournikova
+Global,2002,Athletes,3,Ronaldo
+Global,2002,Athletes,4,Kobe Bryant
+Global,2002,Athletes,5,Zinedine Zidane
+Global,2002,Consumer Brands,1,Ferrari
+Global,2002,Consumer Brands,2,Sony
+Global,2002,Consumer Brands,3,Nokia
+Global,2002,Consumer Brands,4,Disney
+Global,2002,Consumer Brands,5,IKEA
+Global,2002,Kids' Images,1,The Simpsons
+Global,2002,Kids' Images,2,Pokémon
+Global,2002,Kids' Images,3,Snoopy
+Global,2002,Kids' Images,4,Superman
+Global,2002,Kids' Images,5,Batman
+Global,2002,Men,1,Eminem
+Global,2002,Men,2,Brad Pitt
+Global,2002,Men,3,David Beckham
+Global,2002,Men,4,Josh Hartnett
+Global,2002,Men,5,2Pac
+Global,2002,Movies,1,Spiderman
+Global,2002,Movies,2,Harry Potter
+Global,2002,Movies,3,Star Wars
+Global,2002,Movies,4,Jackass
+Global,2002,Movies,5,Scooby Doo
+Global,2002,Musicians and Bands,1,Eminem
+Global,2002,Musicians and Bands,2,Shakira
+Global,2002,Musicians and Bands,3,Madonna
+Global,2002,Musicians and Bands,4,Nelly
+Global,2002,Musicians and Bands,5,2Pac
+Global,2002,News Stories,1,World Cup
+Global,2002,News Stories,2,Iraq
+Global,2002,News Stories,3,Sniper
+Global,2002,News Stories,4,Hurricane Lili
+Global,2002,News Stories,5,Hochwasser
+Global,2002,Retailers,1,IKEA
+Global,2002,Retailers,2,Home Depot
+Global,2002,Retailers,3,Walmart
+Global,2002,Retailers,4,Best Buy
+Global,2002,Retailers,5,Sears
+Global,2002,Technology,1,MP3
+Global,2002,Technology,2,SMS
+Global,2002,Technology,3,WinZip
+Global,2002,Technology,4,Linux
+Global,2002,Technology,5,FTP
+Global,2002,Travel Destinations,1,Paris
+Global,2002,Travel Destinations,2,Canada
+Global,2002,Travel Destinations,3,New York
+Global,2002,Travel Destinations,4,India
+Global,2002,Travel Destinations,5,Las Vegas
+Global,2002,TV Shows,1,The Simpsons
+Global,2002,TV Shows,2,Big Brother
+Global,2002,TV Shows,3,The Osbournes
+Global,2002,TV Shows,4,South Park
+Global,2002,TV Shows,5,SpongeBob SquarePants
+Global,2002,Video Games,1,The Sims
+Global,2002,Video Games,2,Counter Strike
+Global,2002,Video Games,3,GTA 3
+Global,2002,Video Games,4,Warcraft 3
+Global,2002,Video Games,5,Jedi Knight 2
+Global,2002,Women,1,Britney Spears
+Global,2002,Women,2,Pamela Anderson
+Global,2002,Women,3,Jennifer Lopez
+Global,2002,Women,4,Shakira
+Global,2002,Women,5,Anna Kournikova
+France,2002,Marques,1,SNCF
+France,2002,Marques,2,Wanadoo
+France,2002,Marques,3,Michelin
+France,2002,Marques,4,Air France
+France,2002,Marques,5,SFR
+France,2002,Personnalités,1,Britney Spears
+France,2002,Personnalités,2,Shakira
+France,2002,Personnalités,3,Jennifer Lopez
+France,2002,Personnalités,4,Vanessa Demouy
+France,2002,Personnalités,5,Alyssa Milano
+France,2002,Tendances de l'année,1,SNCF
+France,2002,Tendances de l'année,2,Meteo
+France,2002,Tendances de l'année,3,Anpe
+France,2002,Tendances de l'année,4,FNAC
+France,2002,Tendances de l'année,5,Loft Story
+Germany,2002,Die häufigsten Suchbegriffe,1,Lastminute
+Germany,2002,Die häufigsten Suchbegriffe,2,Ryanair
+Germany,2002,Die häufigsten Suchbegriffe,3,Aldi
+Germany,2002,Die häufigsten Suchbegriffe,4,Herr der Ringe
+Germany,2002,Die häufigsten Suchbegriffe,5,Euro
+Germany,2002,Meist gesuchte Automarken,1,BMW
+Germany,2002,Meist gesuchte Automarken,2,Ferrari
+Germany,2002,Meist gesuchte Automarken,3,Audi
+Germany,2002,Meist gesuchte Automarken,4,VW
+Germany,2002,Meist gesuchte Automarken,5,Porsche
+Germany,2002,Meist gesuchte Musiker 2002,1,Shakira
+Germany,2002,Meist gesuchte Musiker 2002,2,Jennifer Lopez
+Germany,2002,Meist gesuchte Musiker 2002,3,Britney Spears
+Germany,2002,Meist gesuchte Musiker 2002,4,No Angels
+Germany,2002,Meist gesuchte Musiker 2002,5,Sarah Connor

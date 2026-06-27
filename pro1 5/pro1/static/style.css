@@ -1,0 +1,36 @@
+#chartdiv{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 50%;
+    box-sizing: border-box;
+    height: 300px;
+    margin-top: 40px;
+}
+#datadiv{
+    position: fixed;
+    top: 1;
+    right: 1;
+    width: 50%;
+    box-sizing: border-box;
+    height: 300px;
+    margin-top: 40px;
+}
+#mapdiv {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  box-sizing: border-box;
+  height: 500px;
+  margin-top: 40px;
+}
+#curveddiv {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  box-sizing: border-box;
+  height: 400px;
+  margin-top: 40px;
+}

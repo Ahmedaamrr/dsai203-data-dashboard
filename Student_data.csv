@@ -1,0 +1,31 @@
+Row_num,Major,Student_ID,Name,Phone,Street_Num,Street_Name,B_date,Gender,Email,Faculty_Name
+1,AI,202201501,Hamza Abdelmoreed,01142859850,10,Nile Street,2004-10-1,Male,hamza.fekry@zewailcity,Computer Science
+2,Software,202201602,Aya Ali,01142859851,20,Pyramids Street,2004-02-15,Female,aya.ali@zewailcity,Computer Science
+3,IT,202201203,Reem Samy,01142859852,30,Cairo Street,2004-08-20,Female,reem.samy@zewailcity,Computer Science
+4,AI,202201701,Ahmed Hassan,01142859853,40,Sphinx Street,2004-04-25,Male,ahmed.hassan@zewailcity,Computer Science
+5,Software,202201802,Fatima Mohamed,01142859854,50,Pharaohs Street,2004-10-30,Female,fatima.mohamed@zewailcity,Computer Science
+6,IT,202201903,Omar Ali,01142859855,60,Nile Banks,2004-01-05,Male,omar.ali@zewailcity,Computer Science
+7,AI,202202004,Layla Ibrahim,01142859856,70,Nile View Street,2004-03-12,Female,layla.ibrahim@zewailcity,Computer Science
+8,Software,202202105,Khaled Salah,01142859857,80,Pyramids View Street,2004-09-18,Male,khaled.salah@zewailcity,Computer Science
+9,IT,202202206,Noura Hassan,01142859858,90,Cairo View Street,2004-12-25,Female,noura.hassan@zewailcity,Computer Science
+10,AI,202201306,Fatima Ali,01142859864,90,Maadi Corniche,2004-12-25,Female,fatima.ali@zewailcity,Computer Science
+11,Software,202201307,Youssef Samir,01142859865,100,October City Street,2004-08-05,Male,youssef.samir@zewailcity,Computer Science
+12,IT,202201308,Nourhan Ahmed,01142859866,130,New Cairo Street,2004-02-28,Female,nourhan.ahmed@zewailcity,Computer Science
+13,AI,202101705,Sarah Youssef,01142859854,50,Tahrir Street,2004-10-30,Female,sarah.youssef@zewailcity,Computer Science
+14,Software,202201107,Youssef Ahmed,01142859865,100,October City Street,2004-08-05,Male,youssef.ahmed@zewailcity,Computer Science
+15,AI,202202307,Mohamed Emam,01142859859,100,Maadi View Street,2004-07-05,Male,mohamed.emam@zewailcity,Computer Science
+16,Nanotechnology,202102408,Mona Mahmoud,01142859860,110,Tahrir View Street,2003-11-30,Female,mona.mahmoud@zewailcity,Engineering
+17,Renewable,202102509,Amr Samir,01142859861,120,Giza View Street,2003-06-15,Male,amr.samir@zewailcity,Engineering
+18,CIE,202101821,Eman Farouk,01142859870,260,Sharkia Street,2003-07-15,Female,eman.farouk@zewailcity,Engineering
+19,Nanotechnology,202101715,Sarah Youssef,01142859854,50,Tahrir Street,2003-10-30,Female,sarah.youssef@zewailcity,Engineering
+20,Renewable,202101406,Mona Khaled,01142859855,60,Giza Street,2003-01-05,Male,marwan.khaled@zewailcity,Engineering
+21Nanotechnology,202102418,Mariam Samir,01141859860,110,Tahrir View Street,2003-11-19,Female,Mariam.Samir@zewailcity,Engineering
+22,Renewable,202102519,Amr Farouk,01141859861,120,Giza View Street,2003-06-11,Male,amr.samir@zewailcity,Engineering
+23,CIE,202101021,Haneen Khaled,01141859870,260,Sharkia Street,2003-07-05,Female,Haneen.Khaled@zewailcity,Engineering
+24,Nanotechnology,202100715,Sarah Youssef,01141859854,50,Tahrir Street,2003-09-30,Female,sarah.youssef@zewailcity,Engineering
+25,Renewable,202101416,Mahmoud Khaled,01141859855,60,Giza Street,2003-01-05,Male,Mahmoud.khaled@zewailcity,Engineering
+26,Biomedical,202001304,Ahmed Mustafa,01142859853,40,Maadi Street,2002-04-25,Male,ahmed.mustafa@zewailcity,Science
+27,Nanoscience,202001522,Hussein Mahmoud,01142859871,270,Assiut Street,2002-03-20,Male,hussein.mahmoud@zewailcity,Science
+28,Physics,202001120,Norhan Adel,01142859869,250,Fayoum Street,2002-11-10,Female,norhan.adel@zewailcity,Science
+29,Biomedical,202001404,Layla Ahmed,01142859862,70,Zamalek Street,2003-09-20,Female,layla.ahmed,Science
+30,Physics,202001305,Omar Hassan,01142859863,80,Mohandiseen Street,2003-04-10,Male,omar.hassan,Science
